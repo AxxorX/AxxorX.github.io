@@ -1,0 +1,22 @@
+name: Unzip Gents-Salon
+on:
+  push:
+    paths:
+      - 'Gents-Salon.zip'
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract zip
+        run: |
+          rm -rf Gents-Salon
+          unzip -q Gents-Salon.zip -d Gents-Salon
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Gents-Salon
+          git commit -m "Extract Gents-Salon demo" || exit 0
+          git push
