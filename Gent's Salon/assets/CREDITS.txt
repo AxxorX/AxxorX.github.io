@@ -1,0 +1,10 @@
+Stand-in media — replace with Gent's Salon's own footage and photos.
+
+Film, poster and stand-in barbershop imagery:
+  Source: Motionsites-AI/barbershop-walk-in (MIT License)
+  https://github.com/Motionsites-AI/barbershop-walk-in
+  Files: street.webp, walk.mp4, idle.mp4, razor.mp4, shave.webp, portraits.webp
+
+These files are placeholders from the open-source reference barbershop, not
+Gent's Salon's own shop. Replace them with the shop's own film and photos
+before publishing.
